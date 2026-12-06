@@ -14,6 +14,7 @@ class Plant:
     def show(self) -> None:
         print(f"{self.name}: {self.height:.1f}cm, {self.how_old} days old")
 
+
 if __name__ == "__main__":
     print("=== Garden Plant Growth ===")
     rose = Plant("Rose", 25, 30, 0.8)

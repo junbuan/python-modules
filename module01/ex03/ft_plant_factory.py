@@ -1,6 +1,6 @@
 class Plant:
-    def __init__(self, name: str, height: float, how_old: int, growth_rate: float
-                 = 1.0) -> None:
+    def __init__(self, name: str, height: float, how_old: int, growth_rate:
+                 float = 1.0) -> None:
         self.name = name
         self.height = height
         self.how_old = how_old
@@ -14,6 +14,7 @@ class Plant:
 
     def show(self) -> None:
         print(f"{self.name}: {self.height:.1f}cm, {self.how_old} days old")
+
 
 if __name__ == "__main__":
     plants: list[Plant] = [Plant("Rose", 25.0, 30, 0.8),

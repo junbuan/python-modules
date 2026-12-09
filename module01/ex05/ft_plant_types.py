@@ -1,49 +1,41 @@
 class Plant:
-    def __init__(self, name: str, height: float, age: int,
-                 growth_rate: float = 1.0) -> None:
-        self.name = name
-        self._height = 0.0
-        self._age = 0
+    def __init__(self, name: str, height: float, how_old: int, growth_rate:
+                 float = 1.0) -> None:
+        self._name = name
+        self._height = height
+        self._how_old = how_old
         self._growth_rate = growth_rate
-        if self._is_valid(height, "height"):
-            self._height = height
-        if self._is_valid(age, "age"):
-            self._age = age
 
-    def _is_valid(self, value: float, field: str) -> bool:
-        if value < 0:
-            print(f"{self.name}: Error, {field} can't be negative")
-            return False
-        return True
+    def age(self) -> None:
+        self._how_old += 1
+
+    def growth(self) -> None:
+        self._height += self._growth_rate
 
     def get_height(self) -> float:
         return self._height
 
-    def set_height(self, height: float) -> None:
-        if self._is_valid(height, "height"):
-            self._height = height
-            print(f"Height updated: {height}cm")
-        else:
-            print("Height update rejected")
-
     def get_age(self) -> int:
-        return self._age
+        return self._how_old
+
+    def set_height(self, value: float) -> None:
+        if value < 0:
+            print(f"{self._name}: Error, height can't be negative")
+            print("Height update rejected")
+        else:
+            self._height = value
+            print(f"Height update: {value}cm")
 
     def set_age(self, age: int) -> None:
-        if self._is_valid(age, "age"):
+        if age < 0:
+            print(f"{self._name}: Error, age cant be negative")
+            print("Age update rejected")
+        else:
             self._age = age
             print(f"Age updated: {age} days")
-        else:
-            print("Age update rejected")
-
-    def grow(self) -> None:
-        self._height += self._growth_rate
-
-    def age(self, days: int = 1) -> None:
-        self._age += days
 
     def show(self) -> None:
-        print(f"{self.name}: {self._height:.1f}cm, {self._age} days old")
+        print(f"{self._name}: {self._height:.1f}cm, {self._how_old} days old")
 
 
 class Flower(Plant):

@@ -1,10 +1,15 @@
-def input_temperature(temperature: str) -> int:
-    return int(temperature)
+def input_temperature(temp_str: str) -> int:
+    temp = int(temp_str)
+    if temp > 40:
+        raise ValueError(f"{temp}°C is too hot for plants (max 40°C)")
+    if temp < 0:
+        raise ValueError(f"{temp}°C is too cold for plants (min 0°C)")
+    return temp
 
 
 def test_temperature() -> None:
     print("=== Garden Temperature ===")
-    tests = ["25", "abc"]
+    tests = ["25", "abc", "100", "-50"]
     for test in tests:
         print(f"\nInput data is '{test}'")
         try:

@@ -41,4 +41,5 @@ if __name__ == "__main__":
     print()
     print("Get a second set of coordinates")
     pos2 = get_player_pos()
-    print(f"Distance between 2 sets of coordinates {round(distance_between(pos2, pos1), 4)}")
+    print(f"Distance between 2 sets of coordinates "
+          f"{round(distance_between(pos2, pos1), 4)}")

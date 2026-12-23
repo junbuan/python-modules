@@ -26,7 +26,7 @@ if __name__ == "__main__":
     if total != 0:
         for name in items:
             percent = (inventory[name] / total) * 100
-            print(f"Item sword represents {round(percent, 1)}%")
+            print(f"Item {name} represents {round(percent, 1)}%")
     if len(items) > 0:
         most_item = items[0]
         least_item = items[0]

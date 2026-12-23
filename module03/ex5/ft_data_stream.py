@@ -34,7 +34,7 @@ def gen_event() -> Generator[tuple[str, str], None, None]:
 
 
 def consume_event(events: list[tuple[str, str]]) -> Generator[tuple[str, str], None, None]:
-
+    
 if __name__ == "__main__":
     a = gen_event()
     for i in range(1000):

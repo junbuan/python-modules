@@ -13,7 +13,7 @@ if __name__ == "__main__":
     print(f"New list with all names capitalized: {capitalized}")
     cap_only = [name for name in players if name[0].isupper()]
     print(f"New list of capitalized names only: {cap_only}")
-    score = {name: random.randint(1,1000) for name in capitalized}
+    score = {name: random.randint(1, 1000) for name in capitalized}
     print(f"Score dict: {score}")
     score_tot = sum(score.values())
     avg = round((score_tot / 9), 2)

@@ -21,7 +21,7 @@ if __name__ == "__main__":
     print(f"Got inventory: {inventory}")
     items = list(inventory.keys())
     print(f"Item list: {items}")
-    total = sum(inventory.values())
+    total = sum(list(inventory.values()))
     print(f"Total quantity of the {len(inventory)} items: {total}")
     if total != 0:
         for name in items:

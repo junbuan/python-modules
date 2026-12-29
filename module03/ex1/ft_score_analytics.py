@@ -24,12 +24,5 @@ def main() -> None:
     print(f"Score range: {max(scores) - min(scores)}")
 
 
-
-
-
-
-
-
-
 if __name__ == "__main__":
     main()
